@@ -10,7 +10,7 @@ conservation still holds and no tokens visibly leave the pool.
 
 Scope: intentionally narrow. A production deployment would add rate
 limits, flash-loan + withdrawal combinations, and tiny-withdrawal pattern
-detection as defense-in-depth. See WRITEUP.md section 6.
+detection as defense-in-depth.
 """
 
 from dataclasses import dataclass
